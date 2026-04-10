@@ -1,0 +1,9 @@
+services:
+  acme-service:
+    build: .
+    container_name: acme-service
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_APPLICATION_NAME=acme
+      - ACME_SOAP_ENDPOINT=https://run.mocky.io/v3/19217075-6d4e-4818-98bc-416d1feb7b84
